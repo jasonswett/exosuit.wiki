@@ -13,6 +13,8 @@ $ cd exosuit
 
 ## Usage
 
+The only thing Exosuit can do as of this writing is launch an EC2 instance for you and let you SSH into it. There are plans for it to do much more (e.g. deploy a Rails application with one command) but this is all for right now.
+
 ### Launching an EC2 instance
 
 You can launch an EC2 instance by using the `launch` command:
