@@ -1,1 +1,1 @@
-Welcome to the exosuit wiki!
+Welcome to the Exosuit wiki!
