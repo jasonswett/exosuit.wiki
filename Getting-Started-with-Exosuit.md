@@ -4,11 +4,12 @@ Since Exosuit is designed specifically for AWS, you'll need an AWS account in or
 
 ## Installation
 
-To install Exosuit, just clone the repo and `cd` into the `exosuit` directory.
+To install Exosuit, just clone the repo, `cd` into the `exosuit` directory and `bundle install`.
 
 ```
 $ git clone https://github.com/jasonswett/exosuit.git
 $ cd exosuit
+$ bundle install
 ```
 
 ## Usage
