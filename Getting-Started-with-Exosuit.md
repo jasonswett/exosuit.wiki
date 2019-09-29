@@ -13,7 +13,14 @@ $ cd exosuit
 
 ## Usage
 
-The only thing Exosuit can do as of this writing is launch an EC2 instance for you and let you SSH into it. There are plans for it to do much more (e.g. deploy a Rails application with one command) but this is all for right now.
+As of this writing Exosuit can:
+
+- Launch EC2 instances
+- Terminate EC2 instances
+- List EC2 instances
+- SSH into EC2 instances
+
+Exosuit does not yet do anything to do with installing Rails, although that of course is in the plans.
 
 ### Launching an EC2 instance
 
@@ -22,21 +29,27 @@ You can launch an EC2 instance by using the `launch` command:
 $ bin/exo launch
 ```
 
-The `launch` command will create a new keypair for you inside the `~/.ssh` and associate that keypair with your new EC2 instance.
+The `launch` command will create a new key pair for you (unless one already exists) inside the `~/.ssh` and associate that keypair with your new EC2 instance.
 
-Within a few seconds, your EC2 instance will be ready.
+Within a few seconds, your EC2 instance will be ready and Exosuit will show you the public DNS for that instance.
 
 ### Listing your EC2 instances
 
-You can check on your EC2 instance by running the `dns` command, which will list the public DNS names for any running EC2 instances you have.
+You can check on your EC2 instance by running the `instances` command, which will list the public DNS names for any running EC2 instances you have.
 
 ```
-$ bin/exo dns
+$ bin/exo instances
+```
+
+To see all your instances, not just running instances, use `instances:all`:
+
+```
+$ bin/exo instances:all
 ```
 
 ### SSHing into your EC2 instances
 
-You can SSH into an EC2 instance by running the `ssh` command. Right now, Exosuit will stupidly SSH into whatever the first instance is that's listed under `bin/exo dns`. Soon this will be changed so you can select which instance to SSH into.
+You can SSH into an EC2 instance by running the `ssh` command. You will be given a prompt to select which instances to SSH into.
 
 ```
 $ bin/exo ssh
@@ -52,9 +65,11 @@ Usage:
 
 These are the commands you can use:
   launch                 Launch a new EC2 instance
-  describe-instances     Alias for aws ec2 describe-instances
+  terminate              Terminate an EC2 instance
+  instances              Show a summary of all running EC2 instances
+  instances:all          Show a summary of EC2 instances (all states)
   dns                    List public DNS names for all EC2 instances
-  ssh                    SSH into one of your EC2 instances 
+  ssh                    SSH into an EC2 instance
 ```
 
 You can also get help by opening an issue on this repo.
