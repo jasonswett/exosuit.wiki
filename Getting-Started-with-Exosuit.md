@@ -55,6 +55,16 @@ You can SSH into an EC2 instance by running the `ssh` command. You will be given
 $ bin/exo ssh
 ```
 
+## Terminating an EC2 instance
+
+To terminate an instance, run:
+
+```
+$ bin/exo terminate
+```
+
+You will be given a prompt of all your running instances. You can select any number of instances to terminate.
+
 ## Getting help
 
 If you run the `bin/exo` command, you'll see some help output, which will look something like this:
