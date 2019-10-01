@@ -5,6 +5,7 @@ Since Exosuit is designed specifically for AWS, you'll need an AWS account in or
 ## Installation
 ```
 $ brew tap jasonswett/exosuit && brew install exosuit
+$ exo --version
 ```
 
 ## Usage
