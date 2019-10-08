@@ -12,10 +12,11 @@ $ exo --version
 
 As of this writing Exosuit can:
 
-- Launch EC2 instances
+- Launch an EC2 instance
+- Install Ruby and nginx on an EC2 instance
 - Terminate EC2 instances
 - List EC2 instances
-- SSH into EC2 instances
+- SSH into an EC2 instance
 
 Exosuit does not yet do anything to do with installing Rails, although that of course is in the plans.
 
@@ -77,6 +78,7 @@ These are the commands you can use:
   instances:all          Show a summary of EC2 instances (all states)
   dns                    List public DNS names for all EC2 instances
   ssh                    SSH into an EC2 instance
+  initialize             Install Ruby and nginx on an instance
 ```
 
 You can also get help by opening an issue on this repo.
