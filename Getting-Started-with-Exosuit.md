@@ -1,7 +1,3 @@
-## Prerequisites
-
-Since Exosuit is designed specifically for AWS, you'll need an AWS account in order to use Exosuit. You'll also need to have the [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html) installed and configured.
-
 ## Installation
 ```
 $ brew tap jasonswett/exosuit && brew install exosuit
